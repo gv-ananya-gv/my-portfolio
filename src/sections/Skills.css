@@ -1,0 +1,32 @@
+.skills-section {
+  text-align: center;
+  padding: 3rem 1rem;
+}
+
+.skills-title {
+  font-size: 2rem;
+  margin-bottom: 2rem;
+  font-weight: 600;
+}
+
+.skills-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 2rem;
+}
+
+.skill-item img {
+  width: 40px;
+  height: 40px;
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+  cursor: pointer;
+  border-radius: 10px; /* 👈 permanent rounded corners */
+}
+
+.skill-item img:hover {
+  transform: scale(1.05); /* 👈 more subtle than 1.2 */
+  box-shadow: 0 2px 6px rgba(0,0,0,0.15); /* softer shadow */
+}
+
+
